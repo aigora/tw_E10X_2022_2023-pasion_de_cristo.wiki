@@ -493,4 +493,4 @@ En principio iba a ser un trabajo exclusivamente hidráulico que se quería cent
 
 Puede parecer algo monótono o simple pero la complejidad se encuentra en las distintas maneras de llegar al mismo objetivo junto con las características que conlleva cada método. El menú no ha variado mucho respecto a los prototipos iniciales,  hemos intentado crear el mas sencillo y dinámico para el usuario pero a la vez permite una ramificación que parte de un mismo punto. La división de la mayoría del trabajo en numerosas funciones hace que el menú no quede demasiado tosco o denso, dejando las mayores dificultades del código ordenadas y simplificadas para su comprensión. 
 
- 
+Como aportación adicional, desarrollamos un pequeño apartado de ayuda encargado de definir los términos importantes y de explicar cada función anteriormente tratada de manera breve. 
