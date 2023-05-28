@@ -107,3 +107,103 @@ void leerLineaCSV( char *nombreArchivo, int nLinea) {
 ```
 
 Esta función es una adaptación de la lectura completa pero deja seleccionar una línea del csv con el objetivo de imprimir solo ese fragmento.(_El código solo cuenta con la función, dentro del menú se implementa un código adicional para que el usuario introduzca la línea que desea ver_)
+
+...
+
+
+**Seleccionando el menú de operaciones, las opciones disponibles son:**
+
+
+![Captura de pantalla 2023-05-28 110354](https://github.com/aigora/tw_E10X_2022_2023-pasion_de_cristo/assets/130755334/cecbce19-c436-4734-b9f2-e97e899a2197)
+
+    - Media.
+
+```
+case 1:
+            printf("Media:\n");
+            MatrizArchivo(vector);
+            			
+            float med = media(vector, longitud);
+	    printf("La media es: %f\n", med);
+break;
+```
+
+Siendo "media":
+
+```
+float media(float vector[], int tamanio)
+{
+	float resultado;
+	int i=0;
+	for(i=0; i<tamanio; i++)
+	{
+		resultado = resultado + vector[i];
+	}
+	resultado=resultado/(i-1);
+	
+	return resultado
+}
+```
+
+Esta opción imprime por pantalla los vectores del archivo numerados, de modo que el usuario puede fácilmente seleccionar los datos cuya media desea conocer, para después realizar el cálculo, sumando cada dato y dividiendo el resultado por el número de datos (menos 1 dado que el primer dato es el nombre del grupo y su valor es 0).
+
+    - Varianza.
+
+```
+case 2:
+            printf("Varianza:\n");
+            MatrizArchivo(vector);
+            			
+            float var = varianza(vector, longitud);
+            printf("La varianza es: %f\n", var);
+break;
+```
+
+Siendo "varianza":
+
+```
+float varianza(float vector_2[], int tamanio_2)
+{
+	float suma_cuadrados=0, x=media(vector_2, tamanio_2), resultado;
+	int i=0;
+	for(i=0; i<tamanio_2; i++)
+	{
+	    suma_cuadrados=suma_cuadrados+(vector_2[i]-x)*(vector_2[i]-x);
+	}
+	resultado=suma_cuadrados/(tamanio_2-1);
+	
+	return resultado;
+}
+```
+Esta opción imprime por pantalla los vectores del archivo numerados, de modo que el usuario puede fácilmente seleccionar los datos cuya variabilidad con respecto de su media desea conocer, para después realizar el cálculo, sumando el producto de la diferencia al cuadrado de cada dato menos la media y dividiendo el resultado por el número de datos (menos 1 dado que el primer dato es el nombre del grupo y su valor es 0).
+
+    - Cuasivarianza.
+
+```
+case 3:
+            printf("Cuasivarianza:\n");
+            MatrizArchivo(vector);
+            			
+            float cuasi = cuasivarianza(vector, longitud);
+            printf("La cuasivarianza es: %f", cuasi);
+break;
+```
+
+Siendo "cuasivarianza":
+
+```
+float cuasivarianza(float vector_3[], int tamanio_3)
+{
+	float suma_cuadrados=0, x=media(vector_3, tamanio_3), resultado;
+	int i=0;
+	for(i=0; i<tamanio_3; i++)
+	{
+	    suma_cuadrados=suma_cuadrados+(vector_3[i]-x)*(vector_3[i]-x);
+	}
+	resultado=suma_cuadrados/(tamanio_3-2);
+	
+	return resultado;
+}
+```
+Esta opción imprime por pantalla los vectores del archivo numerados, de modo que el usuario puede fácilmente seleccionar la muestra cuya variabilidad desea conocer, para después realizar el cálculo, sumando el producto de la diferencia al cuadrado de cada dato menos la media y dividiendo el resultado por el número de datos menos 1 (añadiendo otro menos 1 dado que el primer dato es el nombre del grupo y su valor es 0).
+
