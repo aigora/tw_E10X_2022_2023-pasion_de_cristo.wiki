@@ -515,7 +515,7 @@ int posicion_mediana = longitud / 2;
     }
   }
 ```
-Esta función lleva a cabo el calculo de la mediana, definida como el valor de la variable de posición central en un conjunto de datos ordenados. 
+Esta función lleva a cabo el cálculo de la mediana, definida como el valor de la variable de posición central en un conjunto de datos ordenados. 
 
     -Incremento en porcentaje del vector escogido.
 
@@ -538,7 +538,7 @@ float incremento_en_porcentaje(float vector[], int longitud)
     }
   }
 ```
-Concluyendo con el menú de operaciones hemos creado una función encargada de calcular el incremento en porcentaje entre el primer elemento numérico y el ultimo del vector seleccionado, cuenta con otra función desarrollada por la necesidad de utilizar el valor absoluto.
+Concluyendo con el menú de operaciones hemos creado una función encargada de calcular el incremento en porcentaje entre el primer elemento numérico y el último del vector seleccionado, cuenta con otra función desarrollada por la necesidad de utilizar el valor absoluto.
 
 ## Fichero. 
 
