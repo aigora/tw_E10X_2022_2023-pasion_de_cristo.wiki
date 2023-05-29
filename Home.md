@@ -292,7 +292,7 @@ void MatrizArchivo(float vector[25]) {
     
     fclose(archivo);}
 ```
-Esta función de aquí se encarga de crear una matriz de caracteres a partir de los datos del csv, adicionalmente, se permite seleccionar una fila de las 17 vigentes en la matriz y se forma un vector de datos _float_ que permite llevar a cabo operaciones mas simples y distintas funciones estadísticas que serán explicadas mas adelante. La función se encuentra llena de comprobaciones y la formación de cada carácter de la matriz que han sido camufladas como notas para no sobrecargar la terminal y facilitar al usuario la interpretación de los datos, cabe destacar que a la hora de sacar el vector este cuenta con un pequeño error decimal.
+La función que se muestra sobre este párrafo se encarga de crear una matriz de caracteres a partir de los datos del csv, adicionalmente, se permite seleccionar una fila de las 17 vigentes en la matriz y se forma un vector de datos _float_ que permite llevar a cabo operaciones mas simples y distintas funciones estadísticas que serán explicadas mas adelante. La función se encuentra llena de comprobaciones y la formación de cada carácter de la matriz que han sido camufladas como notas para no sobrecargar la terminal y facilitar al usuario la interpretación de los datos, cabe destacar que a la hora de sacar el vector, este cuenta con un pequeño error decimal.
 
 
     -Visualización de datos por tipo
