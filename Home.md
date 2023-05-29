@@ -3,13 +3,16 @@
 Nuestro programa se centra en dinamizar y facilitar el uso de los datos del fichero escogido, es un fichero simplificado que ha conseguido resolver 
 algunos problemas planteados por la selección de un fichero mas complejo anteriormente, además de facilitar el uso de los datos se procede a utilizar los datos para cálculos estadísticos y como objetivo de visualización a través de matrices y vectores.
 
-El código comienza por el desarrollo de un menú, en el caso del menú presente en nuestro programa nos hemos centrado en hacer que sea lo mas simple e intuitivo para el usuario generando submenús que permitan tener ordenadas las funciones del código, también contiene una salida y un espacio de ayuda que explica las funciones de cada apartado.
+El código comienza por el desarrollo de un menú, en el caso del menú presente en nuestro programa nos hemos centrado en hacer que sea lo mas simple e intuitivo para el usuario generando submenús que permitan tener ordenadas las funciones del código, también contiene una salida y un espacio de ayuda que explica las funciones de cada apartado ,finalizando con la posibilidad de escribir una reseña del trabajo.
 
 **Su estructura principal es la siguiente:** 
 
 
 
-![Captura de pantalla 2023-05-28 191611](https://github.com/aigora/tw_E10X_2022_2023-pasion_de_cristo/assets/130755433/af710e9a-4a09-4c95-a5b3-ec2e14206e7a)
+
+![Captura de pantalla 2023-05-29 200958](https://github.com/aigora/tw_E10X_2022_2023-pasion_de_cristo/assets/130755433/6e52bd4c-251b-4480-bf72-920d0ccb35e9)
+
+
 
 - Menú principal
     - Menú de visualización.
@@ -26,7 +29,8 @@ Cabe destacar que después de adentrarse en las funciones dentro del menú y ser
 
 
 
-![Captura de pantalla 2023-05-28 191736](https://github.com/aigora/tw_E10X_2022_2023-pasion_de_cristo/assets/130755433/31d54e84-6e12-4be1-be24-f87019495940)
+
+![Captura de pantalla 2023-05-29 201836](https://github.com/aigora/tw_E10X_2022_2023-pasion_de_cristo/assets/130755433/4212ac74-1a40-488c-a63d-ad184d201ebd)
 
     - Visualización del csv: Esta función imprime en la terminal el archivo csv a través de caracteres.
 
@@ -337,12 +341,35 @@ printf("\nImpresión de los vectores:\n");
     }
 ```
 
-Para terminar con el menú de visualización, desarrollamos una variante del vector sacado de la matriz aplicando un bucle para extraer los 17 vectores que conforman las filas de la matriz, cuenta con el mismo código que la función _MatrizArchivo_ exceptuando el pequeño fragmento mostrado encargado de desarrollar los vectores.
+ Desarrollamos una variante del vector sacado de la matriz aplicando un bucle para extraer los 17 vectores que conforman las filas de la matriz, cuenta con el mismo código que la función _MatrizArchivo_ exceptuando el pequeño fragmento mostrado encargado de desarrollar los vectores.
+
+    -Ordenar un vector escogido de mayor a menor.
+
+```
+void ordenar_mayor_a_menor(float vector[], int longitud) 
+  {
+    int i, j;
+    float temp;
+
+    for (i = 1; i < longitud ; i++) {
+        for (j = 1; j < longitud - i ; j++) {
+            if (vector[j] < vector[j + 1]) {
+                temp = vector[j];
+                vector[j] = vector[j + 1];
+                vector[j + 1] = temp;
+            }
+        }
+    }
+  }
+```
+
+Para terminar con el menú de visualización encontramos una ordenación del vector de mayor a menor hecha a partir de una función desarrollada en clase.
 
 **Seleccionando el menú de operaciones, las opciones disponibles son:**
 
 
-![Captura de pantalla 2023-05-28 192128](https://github.com/aigora/tw_E10X_2022_2023-pasion_de_cristo/assets/130755433/c1232e14-d0fb-44d7-94d6-4571fb87f022)
+
+![Captura de pantalla 2023-05-29 202800](https://github.com/aigora/tw_E10X_2022_2023-pasion_de_cristo/assets/130755433/c1133c0d-fa72-450e-b10b-9132aeeec051)
 
 
     - Media.
@@ -470,6 +497,49 @@ float encontrarMinimo(float vector[], int longitud) {
 
 Las funciones encargadas del máximo y el mínimo escogen el valor numérico mas grande y el mas pequeño de un mismo vector, al implementarlo dentro del menú mostramos por la terminal el vector junto sus dos valores mencionados. 
 
+    -Mediana 
+
+```
+int posicion_mediana = longitud / 2;
+    // Si la longitud del vector es impar, la mediana es el valor en la posición del medio
+    if (longitud % 2 != 0) 
+	{
+        return vector[posicion_mediana];
+    }
+    // Si la longitud del vector es par, la mediana es el promedio de los dos valores del medio
+    else 
+	{
+        float valor_medio_1 = vector[posicion_mediana - 1];
+        float valor_medio_2 = vector[posicion_mediana];
+        return (valor_medio_1 + valor_medio_2) / 2.0;
+    }
+  }
+```
+Esta función lleva a cabo el calculo de la mediana, definida como el valor de la variable de posición central en un conjunto de datos ordenados. 
+
+    -Incremento en porcentaje del vector escogido.
+
+```
+float incremento_en_porcentaje(float vector[], int longitud)
+  {
+	float incremento = vector[longitud-1] - vector[1];
+	float incremento_porcentaje = (incremento/vector[1])*100;
+	return incremento_porcentaje;
+  }		
+  float valor_absoluto(float numero) 
+  {
+    if (numero < 0)
+	{
+        return -numero;
+    } 
+	else
+	{
+        return numero;
+    }
+  }
+```
+Concluyendo con el menú de operaciones hemos creado una función encargada de calcular el incremento en porcentaje entre el primer elemento numérico y el ultimo del vector seleccionado, cuenta con otra función desarrollada por la necesidad de utilizar el valor absoluto.
+
 ## Fichero. 
 
 Al plantear el trabajo nos decidimos por un fichero que trataba en exclusiva datos hidráulicos a lo largo de los años, pero nos encontramos con muchas dificultades para extraer los datos del fichero, asi que al final seleccionamos un fichero simplificado de generación mensual. 
@@ -493,4 +563,4 @@ En principio iba a ser un trabajo exclusivamente hidráulico que se quería cent
 
 Puede parecer algo monótono o simple pero la complejidad se encuentra en las distintas maneras de llegar al mismo objetivo junto con las características que conlleva cada método. El menú no ha variado mucho respecto a los prototipos iniciales,  hemos intentado crear el mas sencillo y dinámico para el usuario pero a la vez permite una ramificación que parte de un mismo punto. La división de la mayoría del trabajo en numerosas funciones hace que el menú no quede demasiado tosco o denso, dejando las mayores dificultades del código ordenadas y simplificadas para su comprensión. 
 
-Como aportación adicional, desarrollamos un pequeño apartado de ayuda encargado de definir los términos importantes y de explicar cada función anteriormente tratada de manera breve. 
+Como aportación adicional, desarrollamos un pequeño apartado de ayuda encargado de definir los términos importantes y de explicar cada función anteriormente tratada de manera breve y además, se puede escribir una reseña del trabajo que será guardada en un fichero, estos dos puntos le dan un toque de originalidad . 
