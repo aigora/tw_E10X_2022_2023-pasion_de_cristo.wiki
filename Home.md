@@ -23,7 +23,7 @@ El código comienza por el desarrollo de un menú, en el caso del menú presente
     - Menú de ayuda (_contiene en su mayoría definiciones y explicaciones de las funciones de las distintas partes del código_)
 
 
-Cabe destacar que después de adentrarse en las funciones dentro del menú y ser ejecutadas se volverá al menú principal con el objetivo de dar una sensación de sencillez y facilidad a la hora de su uso, puesto de manera simple, tras ejecutar una función se volverá al punto de partida, siempre y cuando no se busque salir del programa.
+Cabe destacar que después de adentrarse en las funciones dentro del menú y ser ejecutadas se volverá al menú principal con el objetivo de dar una sensación de sencillez y facilidad a la hora de su uso, expuesto de manera simple, tras ejecutar una función se volverá al punto de partida, siempre y cuando no se busque salir del programa.
 
 **Adentrándonos en el menú de visualización nos encontramos con las siguientes funciones:**
 
