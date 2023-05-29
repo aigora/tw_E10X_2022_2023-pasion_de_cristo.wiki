@@ -327,7 +327,7 @@ datos todos[17] = {
 	};
 ```
 
-La visualización de datos por tipo se encarga de corregir un pequeño error que se comete al aplicar la vectorización por la matriz, al sacar un vector de la matriz el primer termino numérico será un 0 reemplazando así al titulo de la fila de datos del csv., a través del uso de un vector de estructuras conseguimos sacar los vectores obliterando ese 0 adicional e introduciendo el titulo de cada fila en los vectores como caracteres, hemos considerado importante el implementar distintas funciones para vectorizar debido a la gran diferencia que resulta la programación de cada una de ellas junto a la búsqueda de conseguir la mayor eficacia con un numero de errores lo mas pequeño posible.
+La visualización de datos por tipo se encarga de corregir un pequeño error que se comete al aplicar la vectorización por la matriz, al sacar un vector de la matriz el primer término numérico será un 0 reemplazando así al título de la fila de datos del csv., a través del uso de un vector de estructuras conseguimos sacar los vectores obliterando ese 0 adicional e introduciendo el título de cada fila en los vectores como caracteres, hemos considerado importante implementar distintas funciones para vectorizar, debido a la gran diferencia que resulta la programación de cada una de ellas junto a la búsqueda de conseguir la mayor eficacia con un número de errores lo mas pequeño posible.
 
     -Generacion de vectores completa por fila de matriz
 
