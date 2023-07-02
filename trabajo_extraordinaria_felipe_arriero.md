@@ -63,7 +63,8 @@ La celda de cada tabla es almacenada luego en una matriz de caracteres.
 
 **escribir en el archivo**
 
-`pescritura = fopen("incremento_tablas", "w");
+`
+pescritura = fopen("incremento_tablas", "w");
     if (pescritura == NULL)
     {
         printf("Error al abrir el fichero de escritura");
