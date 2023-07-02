@@ -16,14 +16,14 @@ void incremento_en_porcentaje(char tabla[22][25][1000], int num_filas, FILE *pes
 
 int main()
 {
-   FILE *plectura;
-   FILE *pescritura;
-   plectura = fopen("Def.csv", "r");
-   char vectorfila[1000];
-   char *elemento;
-   int i=0, k=0, p=0;
-   char tabla[22][25][1000];
-   int fila=0;
+    FILE *plectura;
+    FILE *pescritura;
+    plectura = fopen("Def.csv", "r");
+    char vectorfila[1000];
+    char *elemento;
+    int i=0, k=0, p=0;
+    char tabla[22][25][1000];
+    int fila=0;
 
     if (plectura == NULL)
     {
