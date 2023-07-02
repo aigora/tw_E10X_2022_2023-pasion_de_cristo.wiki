@@ -6,12 +6,7 @@ el codigo que he hecho trata de leer un archivo de tipo csv y almacenar el conte
 
 
 lo primero de todo es leer el archivo y almacenar los datos en la matriz.
-`#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-
-void incremento_en_porcentaje(char tabla[22][25][1000], int num_filas, FILE *pescritura);
-
+`
 int main()
 {
    FILE *plectura;
