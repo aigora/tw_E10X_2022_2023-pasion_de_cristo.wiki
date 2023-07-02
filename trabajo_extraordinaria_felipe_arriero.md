@@ -7,6 +7,7 @@ el codigo que he hecho trata de leer un archivo de tipo csv y almacenar el conte
 
 lo primero de todo es leer el archivo y almacenar los datos en la matriz.
 `
+int main(){
     if (plectura == NULL)
     {
         printf("Error al abrir el fichero de lectura");
