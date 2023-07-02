@@ -8,7 +8,8 @@ el codigo que he hecho trata de leer un archivo de tipo csv y almacenar el conte
 lo primero de todo es leer el archivo y almacenar los datos en la matriz.
 
 
-```#include <stdio.h>
+```
+#include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 
@@ -56,7 +57,8 @@ int main()
             columna++;
         }
     }
-fclose(plectura);```
+fclose(plectura);
+```
 
 en esta primera parte lo que se hace es ir leyendo el archivo linea a linea con _fgets_, y a continuacion almacentarlo en el vector al que he llamado vectorfila, a continuacion llamo elemento a cualquier cosa leida antes de una coma con esto me refiero a cada celda de la tabla, esto se consigue con _strtok_.
 La celda de cada tabla es almacenada luego en una matriz de caracteres.
@@ -65,7 +67,8 @@ La celda de cada tabla es almacenada luego en una matriz de caracteres.
 
 para escribir en el archivo uso este codigo:
 
-```pescritura = fopen("incremento_tablas", "w");
+```
+pescritura = fopen("incremento_tablas", "w");
     if (pescritura == NULL)
     {
         printf("Error al abrir el fichero de escritura");
@@ -81,13 +84,15 @@ para escribir en el archivo uso este codigo:
         	    fprintf(pescritura, "%s, ", tabla[k][p]);
 			}
 		}
-    }```
+    }
+```
 
 este codigo lo que hace es crear un archivo tipo _txt_ y luego escribir los datos almacenados en la tabla en el archivo llamado incremento_tablas.
 
 **funcion para ver el incremento**
 
-```void incremento_en_porcentaje(char tabla[22][25][1000], int num_filas, FILE *pescritura)
+```
+void incremento_en_porcentaje(char tabla[22][25][1000], int num_filas, FILE *pescritura)
 {
     for (i=0; i < num_filas; i++)
     {
@@ -103,7 +108,8 @@ este codigo lo que hace es crear un archivo tipo _txt_ y luego escribir los dato
         fprintf(pescritura, "Incremento en la línea %d (%s): %.2f%%\n", i + 1, palabra, incremento_Porcentual);
         }
     }
-}```
+}
+```
 
 
 en esta funcion lo que hago es quitar las primeras 5 lineas de la tabla ya que estas 5 primeras no tienen datos numericos, y luego llamo a la primera columna de cada fila palabla ya que la primera columna de cada linea es el nombre de la linea. luego es simplemente cambiar los numeros de _char_ a _float_ con _atof_ y luego hacer el calculo que te permite saber el porcentaje en el que se ha incrementado cada fila de principio a fin. luego con el _printf_ y el _fprintf_ te imprime los porcentajes de cada linea en el terminal y el el archivo de escritura.
