@@ -54,8 +54,8 @@ int main()
             columna++;
         }
     }
-fclose(plectura);
-`
+fclose(plectura);`
+
 en esta primera parte lo que se hace es ir leyendo el archivo linea a linea con _fgets_, y a continuacion almacentarlo en el vector al que he llamado vectorfila, a continuacion llamo elemento a cualquier cosa leida antes de una coma con esto me refiero a cada celda de la tabla, esto se consigue con _strtok_.
 La celda de cada tabla es almacenada luego en una matriz de caracteres.
 
