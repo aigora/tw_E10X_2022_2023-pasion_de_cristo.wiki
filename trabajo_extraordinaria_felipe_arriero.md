@@ -82,9 +82,11 @@ para escribir en el archivo uso este codigo:
 			}
 		}
     }`
+
 este codigo lo que hace es crear un archivo tipo _txt_ y luego escribir los datos almacenados en la tabla en el archivo llamado incremento_tablas.
 
 **funcion para ver el incremento**
+
 `void incremento_en_porcentaje(char tabla[22][25][1000], int num_filas, FILE *pescritura)
 {
     for (i=0; i < num_filas; i++)
@@ -102,6 +104,7 @@ este codigo lo que hace es crear un archivo tipo _txt_ y luego escribir los dato
         }
     }
 }`
+
 
 en esta funcion lo que hago es quitar las primeras 5 lineas de la tabla ya que estas 5 primeras no tienen datos numericos, y luego llamo a la primera columna de cada fila palabla ya que la primera columna de cada linea es el nombre de la linea. luego es simplemente cambiar los numeros de _char_ a _float_ con _atof_ y luego hacer el calculo que te permite saber el porcentaje en el que se ha incrementado cada fila de principio a fin. luego con el _printf_ y el _fprintf_ te imprime los porcentajes de cada linea en el terminal y el el archivo de escritura.
 
