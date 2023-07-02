@@ -7,17 +7,6 @@ el codigo que he hecho trata de leer un archivo de tipo csv y almacenar el conte
 
 lo primero de todo es leer el archivo y almacenar los datos en la matriz.
 `
-int main()
-{
-   FILE *plectura;
-   FILE *pescritura;
-   plectura = fopen("Def.csv", "r");
-   char vectorfila[1000];
-   char *elemento;
-   int i=0, k=0, p=0;
-   char tabla[22][25][1000];
-   int fila=0;
-
     if (plectura == NULL)
     {
         printf("Error al abrir el fichero de lectura");
