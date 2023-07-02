@@ -62,6 +62,9 @@ en esta primera parte lo que se hace es ir leyendo el archivo linea a linea con 
 La celda de cada tabla es almacenada luego en una matriz de caracteres.
 
 **escribir en el archivo**
+
+para escribir en el archivo uso este codigo:
+
 `pescritura = fopen("incremento_tablas", "w");
     if (pescritura == NULL)
     {
